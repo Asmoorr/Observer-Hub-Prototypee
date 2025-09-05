@@ -1,2 +1,2 @@
-# Observer-Hub-Prototypee
+# Observer-Hub-Prototype
 Vibecoded prototype of the ObserverHub
